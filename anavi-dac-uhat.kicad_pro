@@ -573,7 +573,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "plots/rev10",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
