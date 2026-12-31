@@ -10,145 +10,6 @@
 		(rev "1.0")
 	)
 	(lib_symbols
-		(symbol "+3.3V_1"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3.3V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3.3V_1_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3.3V_1_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Audio:PCM5102A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -764,8 +625,312 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "GND_1"
-			(power global)
+		(symbol "Device:FerriteBead"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FB"
+				(at -3.81 0.635 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FerriteBead"
+				(at 3.81 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Ferrite bead"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "L ferrite bead inductor filter"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FerriteBead_0_1"
+				(polyline
+					(pts
+						(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 1.2954)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.2192)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FerriteBead_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:Jumper_2_Open"
 			(pin_numbers
 				(hide yes)
 			)
@@ -778,19 +943,18 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
+			(property "Reference" "JP"
+				(at 0 2.794 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
+			(property "Value" "Jumper_2_Open"
+				(at 0 -2.286 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -821,7 +985,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(property "Description" "Jumper, 2-pole, open"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -832,7 +996,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "global power"
+			(property "ki_keywords" "Jumper SPST"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -843,11 +1007,32 @@
 					)
 				)
 			)
-			(symbol "GND_1_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
+				)
+			)
+			(symbol "Jumper_2_Open_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
 					(stroke
 						(width 0)
 						(type default)
@@ -857,11 +1042,25 @@
 					)
 				)
 			)
-			(symbol "GND_1_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name ""
+			(symbol "Jumper_2_Open_0_1"
+				(arc
+					(start -1.524 1.27)
+					(mid 0 1.778)
+					(end 1.524 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -869,6 +1068,24 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1940,960 +2157,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "anavi-light-rescue:+3.3V"
-			(power global)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3.3V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3.3V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3.3V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "+3V3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "anavi-light-rescue:+5V"
-			(power global)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+5V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "+5V"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "anavi-light-rescue:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C? C_????_* C_???? SMD*_c Capacitor*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "anavi-light-rescue:GND"
-			(power global)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GND_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "anavi-light-rescue:JUMPER"
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "JUMPER"
-				(at 0 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "JUMPER_0_1"
-				(circle
-					(center -2.54 0)
-					(radius 0.889)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.4892 1.27)
-					(mid 0.0127 2.5097)
-					(end 2.5146 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 0)
-					(radius 0.889)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -7.62 0 0)
-					(length 4.191)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 4.191)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "anavi-light-rescue:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_* Resistor_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "anavi-miracle-rescue:CONN_01X04"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "P"
-				(at 0 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "CONN_01X04"
-				(at 2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin_Header_Straight_1X04 Pin_Header_Angled_1X04 Socket_Strip_Straight_1X04 Socket_Strip_Angled_1X04"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CONN_01X04_0_1"
-				(rectangle
-					(start -1.27 5.08)
-					(end 1.27 -5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 3.937)
-					(end 0.254 3.683)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 1.397)
-					(end 0.254 1.143)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -1.143)
-					(end 0.254 -1.397)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -3.683)
-					(end 0.254 -3.937)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CONN_01X04_1_1"
-				(pin passive line
-					(at -5.08 3.81 0)
-					(length 3.81)
-					(name "P1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 1.27 0)
-					(length 3.81)
-					(name "P2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -1.27 0)
-					(length 3.81)
-					(name "P3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -3.81 0)
-					(length 3.81)
-					(name "P4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mylibrary:CAT24C32WI-GT3"
 			(pin_names
 				(offset 1.016)
@@ -3105,155 +2368,6 @@
 						)
 					)
 					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "mylibrary:I2C_SENS_1"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 1.27 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "I2C_SENS_1"
-				(at 6.35 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "I2C_SENS_1_0_1"
-				(rectangle
-					(start 0 -1.27)
-					(end 12.7 -6.35)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "I2C_SENS_1_1_1"
-				(pin input line
-					(at 17.78 -2.54 180)
-					(length 5.08)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 17.78 -5.08 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -5.08 0)
-					(length 5.08)
-					(name "SCL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -2.54 0)
-					(length 5.08)
-					(name "SDA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4063,8 +3177,12 @@
 		)
 		(symbol "power:+3.3V"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4125,7 +3243,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "power-flag"
+			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4178,8 +3296,146 @@
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
-					(hide yes)
-					(name "+3V3"
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3.3VA"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3.3VA"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3.3VA_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3VA_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4338,8 +3594,12 @@
 		)
 		(symbol "power:GND"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4400,7 +3660,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "power-flag"
+			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4429,8 +3689,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(hide yes)
-					(name "GND"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4565,16 +3824,40 @@
 		)
 	)
 	(junction
+		(at 176.53 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00c32cc1-0781-4acc-a610-69671f2e74ba")
+	)
+	(junction
+		(at 189.23 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0756a7df-cec3-40af-91f0-a7a2b19eeb45")
+	)
+	(junction
 		(at 85.09 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "09a762a0-3df0-4c2b-80f5-79cd32ac75b0")
 	)
 	(junction
+		(at 217.17 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0e4a1520-a62a-4bae-8353-a940e1af4b76")
+	)
+	(junction
 		(at 85.09 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "280b0dcb-14fa-4a07-87cc-69fe39153915")
+	)
+	(junction
+		(at 171.45 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2956c8ab-ec3a-4d93-bc70-3fa68282efbe")
 	)
 	(junction
 		(at 71.12 77.47)
@@ -4595,22 +3878,40 @@
 		(uuid "345d0db5-afa8-4790-839b-293d8c7171b3")
 	)
 	(junction
+		(at 182.88 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3ba0429f-4a73-4225-a4a2-c7458f174cce")
+	)
+	(junction
+		(at 220.98 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f697d85-359d-448a-a5cb-980803e9ced3")
+	)
+	(junction
 		(at 85.09 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "556afbb9-3aa5-4398-afc3-a07dd667fb3d")
 	)
 	(junction
-		(at 226.06 33.02)
+		(at 224.79 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c254cde-fee7-4bbb-9edb-bcb974989ce9")
+	)
+	(junction
+		(at 19.05 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5c69c30a-b3a8-43d9-9c65-d191531d88d3")
 	)
 	(junction
-		(at 157.48 19.05)
+		(at 262.89 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "74af2b77-c1c9-4eae-bff8-96bc046b8c06")
+		(uuid "6e860e90-3105-4601-9c19-79a7032cf267")
 	)
 	(junction
 		(at 20.32 96.52)
@@ -4619,28 +3920,22 @@
 		(uuid "7a7c8fd8-e6cb-4215-acf6-72a01929c4aa")
 	)
 	(junction
-		(at 229.87 33.02)
+		(at 22.86 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "83dfc30b-0e21-49e2-8128-482eb111e2f8")
 	)
 	(junction
-		(at 168.91 45.72)
+		(at 201.93 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8b398452-7864-4ae1-87b2-f3c31f993db8")
+		(uuid "84f58874-6ce3-4906-8039-9f7b213b7ebd")
 	)
 	(junction
-		(at 168.91 30.48)
+		(at 234.95 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "971da4aa-7a1c-47f1-a56d-06807cbf9be9")
-	)
-	(junction
-		(at 204.47 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "98f7a6a3-ac69-4163-be23-0a2022dda0b0")
+		(uuid "879e3764-3903-4515-b259-69c3ecdfa718")
 	)
 	(junction
 		(at 85.09 82.55)
@@ -4667,10 +3962,10 @@
 		(uuid "af344df5-f8f1-4300-8c40-51d1681a9cb2")
 	)
 	(junction
-		(at 172.72 48.26)
+		(at 234.95 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bea25862-abba-489f-bceb-f737bbb678c5")
+		(uuid "b0fde4d4-28ca-474e-915b-e04fd4e2ce2a")
 	)
 	(junction
 		(at 71.12 93.98)
@@ -4685,25 +3980,25 @@
 		(uuid "caa4298d-02d5-4f80-9b9d-47f1bd739f15")
 	)
 	(junction
+		(at 262.89 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce30f2aa-b7de-4d8c-bc72-81b8fce6ea42")
+	)
+	(junction
 		(at 85.09 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d14c13fa-ea15-40da-9a94-8b94ff97985b")
 	)
 	(junction
-		(at 172.72 33.02)
+		(at 176.53 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d67f868d-53f9-4bb4-bd2c-92ef211808ff")
+		(uuid "d1e354f4-6fd1-4175-9812-21e3900db25d")
 	)
 	(junction
-		(at 204.47 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "db076b15-ed3c-497e-91a0-4c967b3f7f23")
-	)
-	(junction
-		(at 252.73 33.02)
+		(at 45.72 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db365f20-ef52-4f93-9aa8-1a5df406c1e7")
@@ -4713,6 +4008,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de759948-161e-4bbe-93f4-670a576de500")
+	)
+	(junction
+		(at 171.45 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1a2dac8-64fa-427f-abad-f048c56aa2a1")
 	)
 	(junction
 		(at 55.88 77.47)
@@ -4735,6 +4036,10 @@
 	(no_connect
 		(at 135.89 115.57)
 		(uuid "114181eb-7392-4a8c-8162-9def16899b0d")
+	)
+	(no_connect
+		(at 135.89 48.26)
+		(uuid "12e4bde1-57b7-404d-b9fb-e7d0908d8f58")
 	)
 	(no_connect
 		(at 135.89 58.42)
@@ -4765,12 +4070,12 @@
 		(uuid "37081654-8f99-4a40-95a5-cb89ab90304e")
 	)
 	(no_connect
-		(at 135.89 100.33)
-		(uuid "3b74bf39-a850-41ab-80d6-abe0d70218a3")
+		(at 227.33 27.94)
+		(uuid "392f8893-3027-4b07-84ff-1af129e70872")
 	)
 	(no_connect
-		(at 135.89 113.03)
-		(uuid "3dd3167d-34d1-4cd3-a8bc-97b26d5a6d71")
+		(at 135.89 100.33)
+		(uuid "3b74bf39-a850-41ab-80d6-abe0d70218a3")
 	)
 	(no_connect
 		(at 135.89 55.88)
@@ -4781,8 +4086,16 @@
 		(uuid "6b27026b-6bc5-4590-8981-08025cadfce8")
 	)
 	(no_connect
+		(at 227.33 41.91)
+		(uuid "754738b0-3390-4090-8d82-cf9c4d0dcbe9")
+	)
+	(no_connect
 		(at 135.89 102.87)
 		(uuid "7cb4adc7-e689-43cd-a738-0ba18c62365e")
+	)
+	(no_connect
+		(at 135.89 45.72)
+		(uuid "7fc09f52-60db-4f00-9ca9-1bbda42c1591")
 	)
 	(no_connect
 		(at 135.89 123.19)
@@ -4805,16 +4118,42 @@
 		(uuid "d22118a9-84cd-4e7d-902f-90d649cbfb67")
 	)
 	(no_connect
-		(at 135.89 107.95)
-		(uuid "df586b02-02b3-429d-a0c0-fe4a87110a37")
-	)
-	(no_connect
 		(at 135.89 110.49)
 		(uuid "f9f43e84-340b-4af7-8310-0549b26e116e")
 	)
 	(no_connect
 		(at 135.89 90.17)
 		(uuid "ff0e0c14-7ce9-493b-9fd4-786183bf280d")
+	)
+	(wire
+		(pts
+			(xy 140.97 113.03) (xy 135.89 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01ab775c-53bd-4002-9334-b04ae16e4405")
+	)
+	(wire
+		(pts
+			(xy 186.69 147.32) (xy 189.23 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "062df86a-63ef-470c-9845-9825c78f41ed")
+	)
+	(wire
+		(pts
+			(xy 182.88 109.22) (xy 182.88 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "067c483a-dcbc-4b41-9948-2016b3b3d890")
 	)
 	(wire
 		(pts
@@ -4828,13 +4167,33 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 45.72) (xy 168.91 45.72)
+			(xy 161.29 124.46) (xy 161.29 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0a742bb2-0657-47bc-9dea-e70308e1113a")
+		(uuid "0c7c0587-eb81-4cad-ad7d-332ed0044937")
+	)
+	(wire
+		(pts
+			(xy 217.17 147.32) (xy 217.17 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cd6cd4c-a03c-4635-a308-c460bb93e6bc")
+	)
+	(wire
+		(pts
+			(xy 195.58 109.22) (xy 195.58 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0db913db-37e7-4b2d-ad4d-58d593b4a260")
 	)
 	(wire
 		(pts
@@ -4848,23 +4207,23 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 33.02) (xy 204.47 48.26)
+			(xy 201.93 144.78) (xy 201.93 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "12fa2f78-4760-40d1-bb1a-cac098e3f8a3")
+		(uuid "10fe3c73-184c-4efd-94d5-51f842c6f87a")
 	)
 	(wire
 		(pts
-			(xy 168.91 53.34) (xy 168.91 45.72)
+			(xy 262.89 87.63) (xy 262.89 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "12fdda94-0d81-4544-a0b3-87cf964736c6")
+		(uuid "1147c781-97c4-459e-bdd6-f9565ae558eb")
 	)
 	(wire
 		(pts
@@ -4878,13 +4237,33 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 20.32) (xy 168.91 20.32)
+			(xy 135.89 105.41) (xy 148.59 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "18ca81dd-94c5-4d8f-956e-df7c87fd0b93")
+		(uuid "17b8d9c5-cf52-494e-886e-a418a7709e40")
+	)
+	(wire
+		(pts
+			(xy 156.21 153.67) (xy 156.21 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a99f1f4-cb53-41da-a34f-87b2dc10b280")
+	)
+	(wire
+		(pts
+			(xy 234.95 146.05) (xy 234.95 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bb48a58-fd56-4de1-8dec-e53100ebf2b7")
 	)
 	(wire
 		(pts
@@ -4898,13 +4277,13 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 19.05) (xy 161.29 19.05)
+			(xy 228.6 137.16) (xy 234.95 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1d518792-7ec3-4fd6-94e0-4de5fbf3044e")
+		(uuid "1f563c31-c9a4-4f9b-8f42-8062331357a2")
 	)
 	(wire
 		(pts
@@ -4918,7 +4297,37 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 33.02) (xy 252.73 29.21)
+			(xy 133.35 153.67) (xy 133.35 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "207b5593-5679-41cc-a103-da76de48369c")
+	)
+	(wire
+		(pts
+			(xy 186.69 124.46) (xy 220.98 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21863be6-7b61-4bf9-a014-c9f179da8a05")
+	)
+	(wire
+		(pts
+			(xy 148.59 142.24) (xy 161.29 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2449b7fe-3cca-4aa9-af3d-a1a7f922c963")
+	)
+	(wire
+		(pts
+			(xy 45.72 24.13) (xy 45.72 20.32)
 		)
 		(stroke
 			(width 0)
@@ -4928,17 +4337,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 33.02) (xy 177.8 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2764df4e-6524-4e92-b3c2-377361d2725a")
-	)
-	(wire
-		(pts
-			(xy 252.73 44.45) (xy 252.73 46.99)
+			(xy 45.72 35.56) (xy 45.72 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4948,23 +4347,43 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 22.86) (xy 172.72 33.02)
+			(xy 161.29 107.95) (xy 135.89 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2d1af4b2-022f-4455-819b-78883658e880")
+		(uuid "2791f2ee-efab-47dc-b907-a7eca27d7747")
 	)
 	(wire
 		(pts
-			(xy 200.66 22.86) (xy 204.47 22.86)
+			(xy 227.33 44.45) (xy 236.22 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3154fe1e-b45f-4d3b-8bab-828e398110b6")
+		(uuid "29ee18d0-fc04-4f07-86c7-93ac776a98e1")
+	)
+	(wire
+		(pts
+			(xy 220.98 111.76) (xy 220.98 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cfd342e-d881-466b-a71b-9049ccacf63a")
+	)
+	(wire
+		(pts
+			(xy 140.97 139.7) (xy 161.29 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2eccbbc2-ff20-4526-afa2-af55d089d0f1")
 	)
 	(wire
 		(pts
@@ -4978,6 +4397,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 101.6) (xy 195.58 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32d4106a-4536-4554-b738-409c364389f8")
+	)
+	(wire
+		(pts
 			(xy 74.93 96.52) (xy 74.93 88.9)
 		)
 		(stroke
@@ -4985,6 +4414,26 @@
 			(type default)
 		)
 		(uuid "33529587-bbb4-4ca0-bcdf-15fd64295461")
+	)
+	(wire
+		(pts
+			(xy 133.35 161.29) (xy 133.35 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33df62a1-7052-4af7-89e1-bd40d97a2345")
+	)
+	(wire
+		(pts
+			(xy 171.45 80.01) (xy 171.45 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "344e2f91-ab18-4c65-855b-f5c048ada7db")
 	)
 	(wire
 		(pts
@@ -5028,6 +4477,76 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 115.57) (xy 67.31 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cca1edf-1396-4678-983a-ebbf60823352")
+	)
+	(wire
+		(pts
+			(xy 173.99 119.38) (xy 173.99 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3df10024-40db-47f5-bc37-21cf71d974b7")
+	)
+	(wire
+		(pts
+			(xy 173.99 87.63) (xy 220.98 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e764a87-4cbd-475c-8c30-3d4a179db16b")
+	)
+	(wire
+		(pts
+			(xy 228.6 111.76) (xy 234.95 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f05c823-35ab-4709-8603-025d84644024")
+	)
+	(wire
+		(pts
+			(xy 189.23 147.32) (xy 189.23 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fe0ad71-bb98-4cbb-b85b-c1186a53fc63")
+	)
+	(wire
+		(pts
+			(xy 227.33 25.4) (xy 237.49 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41d8fbb8-172d-4425-b1c6-6da6cf4aac86")
+	)
+	(wire
+		(pts
+			(xy 182.88 110.49) (xy 189.23 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42ea18a4-f23b-489f-854e-444494b8d0fa")
+	)
+	(wire
+		(pts
 			(xy 85.09 82.55) (xy 87.63 82.55)
 		)
 		(stroke
@@ -5048,6 +4567,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 161.29) (xy 125.73 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47987749-fac4-4808-ba8a-2fb6a1d4addb")
+	)
+	(wire
+		(pts
 			(xy 85.09 69.85) (xy 87.63 69.85)
 		)
 		(stroke
@@ -5058,23 +4587,23 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 22.86) (xy 204.47 33.02)
+			(xy 133.35 137.16) (xy 161.29 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4ce03590-e0e1-4703-b46c-7b385c2aeba2")
+		(uuid "49aa605b-4610-4caf-adfb-ba150cda6666")
 	)
 	(wire
 		(pts
-			(xy 167.64 62.23) (xy 167.64 63.5)
+			(xy 125.73 132.08) (xy 161.29 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4d263ade-e7f8-4e05-9c33-8ddaf37b7269")
+		(uuid "4b937249-f877-4532-b57d-c89c59acf50f")
 	)
 	(wire
 		(pts
@@ -5088,23 +4617,73 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 17.78) (xy 200.66 20.32)
+			(xy 148.59 105.41) (xy 148.59 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "572bf966-40b4-4074-84f8-0470619143e0")
+		(uuid "52acb9b6-ec9b-4e83-a32f-a005d7f28cc7")
 	)
 	(wire
 		(pts
-			(xy 168.91 45.72) (xy 177.8 45.72)
+			(xy 224.79 158.75) (xy 275.59 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5f6e639f-95ed-4303-8980-8778eda41905")
+		(uuid "531fd0fd-92bb-441d-a4a9-810aaf7c598a")
+	)
+	(wire
+		(pts
+			(xy 125.73 153.67) (xy 125.73 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55189a91-62c7-455f-9753-6bdc01cb12ec")
+	)
+	(wire
+		(pts
+			(xy 156.21 144.78) (xy 161.29 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59ec9b23-9e2a-4e6e-90af-7e3a63b1d512")
+	)
+	(wire
+		(pts
+			(xy 199.39 139.7) (xy 199.39 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b5e8afe-1281-4d5c-ad73-b1d3c7a3ccd6")
+	)
+	(wire
+		(pts
+			(xy 181.61 80.01) (xy 185.42 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f0e491c-0c4a-4c7b-a5cb-c554fad22f96")
+	)
+	(wire
+		(pts
+			(xy 59.69 20.32) (xy 59.69 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "602730d2-bbd1-4a05-9a5f-682c0620385e")
 	)
 	(wire
 		(pts
@@ -5118,13 +4697,13 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 63.5) (xy 175.26 53.34)
+			(xy 148.59 153.67) (xy 148.59 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6394698e-c511-48f6-a170-eca5f874ef62")
+		(uuid "60cbf17b-b455-41a3-a2f9-7673b29a3b8a")
 	)
 	(wire
 		(pts
@@ -5138,7 +4717,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 33.02) (xy 229.87 33.02)
+			(xy 19.05 24.13) (xy 22.86 24.13)
 		)
 		(stroke
 			(width 0)
@@ -5158,7 +4737,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 29.21) (xy 226.06 33.02)
+			(xy 19.05 20.32) (xy 19.05 24.13)
 		)
 		(stroke
 			(width 0)
@@ -5168,33 +4747,143 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 27.94) (xy 200.66 30.48)
+			(xy 201.93 144.78) (xy 201.93 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6b41495f-e4a9-4d37-a4a1-aa4d36db4945")
+		(uuid "680cdcb6-dd72-46ff-93a3-a3820e1a7b02")
 	)
 	(wire
 		(pts
-			(xy 200.66 43.18) (xy 200.66 45.72)
+			(xy 234.95 137.16) (xy 248.92 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "75e88b7a-fc04-4bb6-8939-7c1e7690d546")
+		(uuid "6831b13f-c873-4a62-9d11-f314b10f233e")
 	)
 	(wire
 		(pts
-			(xy 172.72 33.02) (xy 172.72 48.26)
+			(xy 231.14 66.04) (xy 250.19 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "89711f39-6d00-4fee-9dff-6eb0d2bd8070")
+		(uuid "68a7bd3e-df3b-407e-acab-c2670518b001")
+	)
+	(wire
+		(pts
+			(xy 220.98 87.63) (xy 275.59 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a41cbb6-e151-4907-833a-fa6f892cf063")
+	)
+	(wire
+		(pts
+			(xy 220.98 83.82) (xy 220.98 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e1284b2-c02e-413d-a89a-98dfbdcb05fa")
+	)
+	(wire
+		(pts
+			(xy 231.14 71.12) (xy 250.19 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75e8f013-f676-4540-aac1-d3d09690212a")
+	)
+	(wire
+		(pts
+			(xy 275.59 87.63) (xy 275.59 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d030960-7ef8-4220-9870-23bb14c8345d")
+	)
+	(wire
+		(pts
+			(xy 262.89 133.35) (xy 262.89 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f006cd1-0764-475f-8322-0f77437ee801")
+	)
+	(wire
+		(pts
+			(xy 148.59 161.29) (xy 148.59 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81bd92f1-d8be-4759-a206-9c9a93b6d53c")
+	)
+	(wire
+		(pts
+			(xy 59.69 29.21) (xy 66.04 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "825d595f-aa91-407f-a43e-3542e3ea33f1")
+	)
+	(wire
+		(pts
+			(xy 220.98 158.75) (xy 224.79 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8322fdf6-87a8-49d1-ac97-feb1417bd2d5")
+	)
+	(wire
+		(pts
+			(xy 156.21 161.29) (xy 156.21 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86ef6a8c-9207-4e9b-861b-4049a71ec73c")
+	)
+	(wire
+		(pts
+			(xy 227.33 30.48) (xy 236.22 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a0e2a1b-12a3-4389-903b-1d4aa51bca6d")
+	)
+	(wire
+		(pts
+			(xy 201.93 147.32) (xy 209.55 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b893f52-d6b4-4aca-a6b2-e2d2e03366f0")
 	)
 	(wire
 		(pts
@@ -5218,16 +4907,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 30.48) (xy 168.91 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "911aa946-11a4-4082-a79a-bc4f1c265350")
-	)
-	(wire
-		(pts
 			(xy 85.09 67.31) (xy 87.63 67.31)
 		)
 		(stroke
@@ -5248,13 +4927,33 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 33.02) (xy 226.06 36.83)
+			(xy 80.01 29.21) (xy 80.01 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9609be54-6afb-4774-bb2a-d8c5a3430412")
+	)
+	(wire
+		(pts
+			(xy 19.05 24.13) (xy 19.05 27.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "96d79fa7-7c6e-4a1a-bd4b-b734c1e83a86")
+	)
+	(wire
+		(pts
+			(xy 189.23 156.21) (xy 189.23 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98225d1c-c899-48bd-ad66-69ef2c09ae95")
 	)
 	(wire
 		(pts
@@ -5268,47 +4967,27 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 48.26) (xy 172.72 48.26)
+			(xy 171.45 68.58) (xy 167.64 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9a87bfc4-c304-4037-8ceb-f6545574a9e8")
+		(uuid "99b7fad4-dee4-4a28-b2dd-c9bf5a850c2f")
 	)
 	(wire
 		(pts
-			(xy 168.91 20.32) (xy 168.91 30.48)
+			(xy 217.17 139.7) (xy 209.55 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9d98d134-0903-4480-ac01-2f2837a27307")
+		(uuid "9fc01c67-eb09-4316-8fbb-b810ee0337b9")
 	)
 	(wire
 		(pts
-			(xy 170.18 59.69) (xy 170.18 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9db3ac41-9874-4f5d-916a-b8ad91d51ff8")
-	)
-	(wire
-		(pts
-			(xy 168.91 30.48) (xy 177.8 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ea7772d-2394-43a7-a729-9e75e31736d2")
-	)
-	(wire
-		(pts
-			(xy 240.03 43.18) (xy 240.03 45.72)
+			(xy 33.02 34.29) (xy 33.02 36.83)
 		)
 		(stroke
 			(width 0)
@@ -5318,7 +4997,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 35.56) (xy 229.87 35.56)
+			(xy 25.4 26.67) (xy 22.86 26.67)
 		)
 		(stroke
 			(width 0)
@@ -5328,13 +5007,13 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 48.26) (xy 177.8 48.26)
+			(xy 186.69 144.78) (xy 201.93 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a5359824-884d-4ba5-bd73-d9cfaa4f7fe6")
+		(uuid "a2623af6-18ad-447c-8c76-4819f7944da8")
 	)
 	(wire
 		(pts
@@ -5348,6 +5027,66 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 152.4) (xy 171.45 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a58502d3-d7e9-46be-9ddd-de58a9187bdb")
+	)
+	(wire
+		(pts
+			(xy 181.61 68.58) (xy 185.42 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a625dcd0-9205-495a-b20a-8952f99315ed")
+	)
+	(wire
+		(pts
+			(xy 173.99 156.21) (xy 176.53 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a98f6bed-b8d0-4e74-a0c2-011f87cbffaf")
+	)
+	(wire
+		(pts
+			(xy 186.69 127) (xy 220.98 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b10aa852-b006-458d-8579-c0e60c8b2a3d")
+	)
+	(wire
+		(pts
+			(xy 171.45 68.58) (xy 173.99 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1767308-4f24-4167-bed1-39924fe27c70")
+	)
+	(wire
+		(pts
+			(xy 227.33 39.37) (xy 237.49 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1b20063-223f-49f6-9ad6-1137806c55f6")
+	)
+	(wire
+		(pts
 			(xy 24.13 91.44) (xy 20.32 91.44)
 		)
 		(stroke
@@ -5355,16 +5094,6 @@
 			(type default)
 		)
 		(uuid "b28b3aad-ce7a-4d5e-8b52-2d16de7b6b1e")
-	)
-	(wire
-		(pts
-			(xy 175.26 53.34) (xy 168.91 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2e89f5e-ca15-49dd-95fd-37eb638bd963")
 	)
 	(wire
 		(pts
@@ -5378,13 +5107,53 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 30.48) (xy 168.91 45.72)
+			(xy 186.69 139.7) (xy 199.39 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bc8b77e2-6747-4d7c-8958-8fc437abe63a")
+		(uuid "b38db327-5e87-43c8-98de-cc160456d4f4")
+	)
+	(wire
+		(pts
+			(xy 234.95 111.76) (xy 234.95 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5e75f97-43be-4251-a6f4-4314cf2e9a11")
+	)
+	(wire
+		(pts
+			(xy 199.39 132.08) (xy 196.85 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9b38a25-4842-46d3-89ad-caec6fb761d6")
+	)
+	(wire
+		(pts
+			(xy 275.59 158.75) (xy 275.59 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9e23f04-e376-40c5-8a69-8641f7a8470d")
+	)
+	(wire
+		(pts
+			(xy 220.98 127) (xy 220.98 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "baa0b188-7c35-4bed-a863-48ef448a526d")
 	)
 	(wire
 		(pts
@@ -5408,7 +5177,17 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 33.02) (xy 252.73 33.02)
+			(xy 234.95 120.65) (xy 234.95 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be5b8be6-fdae-4a3d-bed1-58ac3cc0ce42")
+	)
+	(wire
+		(pts
+			(xy 40.64 24.13) (xy 45.72 24.13)
 		)
 		(stroke
 			(width 0)
@@ -5418,13 +5197,53 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 91.44) (xy 67.31 102.87)
+			(xy 161.29 127) (xy 140.97 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c4129259-280e-48df-91c2-6eb4a1fc03d9")
+		(uuid "bf7bfa40-dd6e-45cc-8568-2d5f56054118")
+	)
+	(wire
+		(pts
+			(xy 140.97 161.29) (xy 140.97 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfd2b776-b5eb-4239-93c5-0cfcfa4d3c11")
+	)
+	(wire
+		(pts
+			(xy 140.97 127) (xy 140.97 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bff5f3ed-9eae-440f-93e4-3059bc933158")
+	)
+	(wire
+		(pts
+			(xy 67.31 91.44) (xy 67.31 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c11463df-6c88-401b-91df-5321fd069f71")
+	)
+	(wire
+		(pts
+			(xy 234.95 137.16) (xy 234.95 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2801cb2-1b75-4ab4-8024-10bdd12c763d")
 	)
 	(wire
 		(pts
@@ -5438,13 +5257,13 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 33.02) (xy 200.66 33.02)
+			(xy 73.66 29.21) (xy 80.01 29.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ca48b8c9-42a1-436b-92cc-1c6a5ab062ae")
+		(uuid "c86ce298-b3f2-4674-bb84-51717de04e81")
 	)
 	(wire
 		(pts
@@ -5458,7 +5277,27 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 33.02) (xy 232.41 33.02)
+			(xy 217.17 143.51) (xy 217.17 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf5f801f-4aa9-42f1-9199-d50b5d9ea835")
+	)
+	(wire
+		(pts
+			(xy 176.53 101.6) (xy 176.53 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3706eea-14c5-4bca-b207-53208f40a663")
+	)
+	(wire
+		(pts
+			(xy 22.86 24.13) (xy 25.4 24.13)
 		)
 		(stroke
 			(width 0)
@@ -5488,7 +5327,27 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 44.45) (xy 226.06 46.99)
+			(xy 140.97 153.67) (xy 140.97 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfbdd12a-27ec-4c85-95a4-8f0efccfaae8")
+	)
+	(wire
+		(pts
+			(xy 171.45 80.01) (xy 171.45 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfde304e-4378-4954-88f6-a528b6899750")
+	)
+	(wire
+		(pts
+			(xy 19.05 35.56) (xy 19.05 38.1)
 		)
 		(stroke
 			(width 0)
@@ -5498,23 +5357,53 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 22.86) (xy 172.72 22.86)
+			(xy 173.99 152.4) (xy 173.99 156.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e30fb371-7146-4845-9860-595357c2a1b2")
+		(uuid "e3d4f98c-a944-44aa-bbc3-e48622957b41")
 	)
 	(wire
 		(pts
-			(xy 161.29 33.02) (xy 172.72 33.02)
+			(xy 195.58 110.49) (xy 189.23 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e45fe090-bc92-4bd8-84a2-e503098da63b")
+		(uuid "e7db975d-d316-40e9-a348-a77e898581f6")
+	)
+	(wire
+		(pts
+			(xy 231.14 63.5) (xy 236.22 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8d8c712-37bd-4ae7-8477-a84446c5d66e")
+	)
+	(wire
+		(pts
+			(xy 186.69 132.08) (xy 189.23 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea13ccd7-641f-4a75-a8e5-e5349882b36f")
+	)
+	(wire
+		(pts
+			(xy 171.45 80.01) (xy 173.99 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea2f2613-31a6-4a06-95d0-3c67af0083b6")
 	)
 	(wire
 		(pts
@@ -5525,16 +5414,6 @@
 			(type default)
 		)
 		(uuid "ec2f5ee0-d016-4b83-89bd-fe54746ce190")
-	)
-	(wire
-		(pts
-			(xy 172.72 48.26) (xy 172.72 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec7a6a9e-65a2-4617-8e27-b7d9b77b4eb7")
 	)
 	(wire
 		(pts
@@ -5568,13 +5447,23 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 19.05) (xy 157.48 19.05)
+			(xy 234.95 111.76) (xy 248.92 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ef9e2014-f971-4117-ab40-0672621efad5")
+		(uuid "f02ac6fa-366b-4486-aaf5-a0295053ef94")
+	)
+	(wire
+		(pts
+			(xy 176.53 152.4) (xy 176.53 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1e52adf-3eda-4ddc-b28a-b1918dccd822")
 	)
 	(wire
 		(pts
@@ -5588,23 +5477,13 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 48.26) (xy 200.66 48.26)
+			(xy 176.53 156.21) (xy 176.53 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f294a229-6752-4bf0-afcf-4e666738928a")
-	)
-	(wire
-		(pts
-			(xy 161.29 26.67) (xy 161.29 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f36d557b-f4f0-40bb-affa-1654c552b6a6")
+		(uuid "f3cbf642-13d9-4299-ae1b-daa3adea65bd")
 	)
 	(wire
 		(pts
@@ -5618,7 +5497,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 33.02) (xy 252.73 36.83)
+			(xy 45.72 24.13) (xy 45.72 27.94)
 		)
 		(stroke
 			(width 0)
@@ -5628,7 +5507,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 35.56) (xy 229.87 33.02)
+			(xy 22.86 26.67) (xy 22.86 24.13)
 		)
 		(stroke
 			(width 0)
@@ -5638,23 +5517,33 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 26.67) (xy 157.48 30.48)
+			(xy 217.17 143.51) (xy 220.98 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f4c296cd-7bdd-4b60-9028-ba2456db2135")
+		(uuid "f7efd759-c45f-4aff-a1bd-5e66eb65ad03")
 	)
 	(wire
 		(pts
-			(xy 204.47 48.26) (xy 204.47 53.34)
+			(xy 220.98 143.51) (xy 220.98 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f6b309ed-b272-42a6-bfd7-1ce69dd0cd40")
+		(uuid "fa295c69-b537-4797-9ff9-db311ad9ffce")
+	)
+	(wire
+		(pts
+			(xy 176.53 101.6) (xy 182.88 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa4c720d-793b-4279-b7c3-17c6a83f138d")
 	)
 	(wire
 		(pts
@@ -5678,6 +5567,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 129.54) (xy 161.29 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "feba3085-b604-4856-8522-54abb2aa6fe8")
+	)
+	(wire
+		(pts
 			(xy 85.09 69.85) (xy 85.09 72.39)
 		)
 		(stroke
@@ -5685,6 +5584,66 @@
 			(type default)
 		)
 		(uuid "fff9e3c7-0ef4-4b7d-96a6-da11bb3a237c")
+	)
+	(label "OUTR"
+		(at 250.19 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22235f59-c35c-4b4c-830c-2e5dddc42e72")
+	)
+	(label "OUTR"
+		(at 248.92 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "28759571-e47a-40e9-a543-d22553f6c03e")
+	)
+	(label "OUTL"
+		(at 250.19 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2d72803b-cbc8-4d93-b9b2-93d07e9dfd89")
+	)
+	(label "OUTL"
+		(at 237.49 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "46a7759b-39a4-41df-8fdc-ab0fa752fc70")
+	)
+	(label "OUTR"
+		(at 237.49 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "51f43393-ca4c-481d-b303-c56f8668ec2e")
+	)
+	(label "OUTL"
+		(at 248.92 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db56d3ee-9894-47d3-b259-f8ffe2f4d97a")
 	)
 	(symbol
 		(lib_id "mylibrary:CAT24C32WI-GT3")
@@ -5782,7 +5741,7 @@
 		)
 	)
 	(symbol
-		(lib_id "anavi-light-rescue:R")
+		(lib_id "Device:R")
 		(at 67.31 85.09 0)
 		(unit 1)
 		(body_style 1)
@@ -5812,7 +5771,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603_HandSoldering"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 65.532 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -5825,6 +5784,7 @@
 		)
 		(property "Datasheet" ""
 			(at 67.31 85.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5833,8 +5793,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 67.31 85.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5859,7 +5820,7 @@
 		)
 	)
 	(symbol
-		(lib_id "anavi-light-rescue:R")
+		(lib_id "Device:R")
 		(at 71.12 85.09 0)
 		(unit 1)
 		(body_style 1)
@@ -5889,7 +5850,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603_HandSoldering"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 69.342 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -5902,6 +5863,7 @@
 		)
 		(property "Datasheet" ""
 			(at 71.12 85.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5910,8 +5872,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 71.12 85.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5936,7 +5899,7 @@
 		)
 	)
 	(symbol
-		(lib_id "anavi-light-rescue:R")
+		(lib_id "Device:R")
 		(at 74.93 85.09 0)
 		(unit 1)
 		(body_style 1)
@@ -5966,7 +5929,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603_HandSoldering"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 73.152 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -5979,6 +5942,7 @@
 		)
 		(property "Datasheet" ""
 			(at 74.93 85.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5987,8 +5951,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 74.93 85.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6013,7 +5978,7 @@
 		)
 	)
 	(symbol
-		(lib_id "anavi-light-rescue:C")
+		(lib_id "Device:C")
 		(at 52.07 77.47 270)
 		(unit 1)
 		(body_style 1)
@@ -6045,7 +6010,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 48.26 78.4352 0)
 			(hide yes)
 			(show_name no)
@@ -6058,6 +6023,7 @@
 		)
 		(property "Datasheet" ""
 			(at 52.07 77.47 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6066,8 +6032,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 52.07 77.47 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6092,155 +6059,7 @@
 		)
 	)
 	(symbol
-		(lib_id "anavi-light-rescue:GND")
-		(at 20.32 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000056fb5aa8")
-		(property "Reference" "#PWR01"
-			(at 20.32 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 20.32 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 20.32 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 20.32 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ddcb9fa4-a6a2-4bdd-a959-54c0c6f976da")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "anavi-light-rescue:GND")
-		(at 48.26 77.47 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000056fb5b93")
-		(property "Reference" "#PWR02"
-			(at 41.91 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 44.45 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 48.26 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 48.26 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 48.26 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "52d46255-2988-456e-9707-eea6d5e482c0")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "anavi-light-rescue:+3.3V")
+		(lib_id "power:+3.3V")
 		(at 55.88 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -6273,6 +6092,7 @@
 		)
 		(property "Footprint" ""
 			(at 55.88 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6283,6 +6103,7 @@
 		)
 		(property "Datasheet" ""
 			(at 55.88 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6291,8 +6112,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
 			(at 55.88 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6314,7 +6136,7 @@
 		)
 	)
 	(symbol
-		(lib_id "anavi-light-rescue:GND")
+		(lib_id "power:GND")
 		(at 67.31 118.11 0)
 		(unit 1)
 		(body_style 1)
@@ -6347,6 +6169,7 @@
 		)
 		(property "Footprint" ""
 			(at 67.31 118.11 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6357,6 +6180,7 @@
 		)
 		(property "Datasheet" ""
 			(at 67.31 118.11 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6365,8 +6189,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 67.31 118.11 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6580,81 +6405,7 @@
 		)
 	)
 	(symbol
-		(lib_id "anavi-light-rescue:GND")
-		(at 85.09 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000056fd1b71")
-		(property "Reference" "#PWR05"
-			(at 85.09 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 85.09 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 85.09 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 85.09 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "efbd3197-cbc9-408a-a2b5-e8292a952aae")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "anavi-light-rescue:+3.3V")
+		(lib_id "power:+3.3V")
 		(at 87.63 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -6687,6 +6438,7 @@
 		)
 		(property "Footprint" ""
 			(at 87.63 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6697,6 +6449,7 @@
 		)
 		(property "Datasheet" ""
 			(at 87.63 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6705,8 +6458,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
 			(at 87.63 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6728,7 +6482,7 @@
 		)
 	)
 	(symbol
-		(lib_id "anavi-light-rescue:+5V")
+		(lib_id "power:+5V")
 		(at 87.63 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -6761,6 +6515,7 @@
 		)
 		(property "Footprint" ""
 			(at 87.63 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6771,6 +6526,7 @@
 		)
 		(property "Datasheet" ""
 			(at 87.63 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6779,8 +6535,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 87.63 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6802,392 +6559,7 @@
 		)
 	)
 	(symbol
-		(lib_id "mylibrary:I2C_SENS_1")
-		(at 182.88 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005704a9c3")
-		(property "Reference" "SENS1"
-			(at 185.42 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "I2C_SENS_1"
-			(at 189.23 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 182.88 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 182.88 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fa37a123-2087-449f-b3d4-b734192c4b4e")
-		)
-		(pin "2"
-			(uuid "8c64c50b-8acd-44f2-8c5f-ba9201a3c7bd")
-		)
-		(pin "3"
-			(uuid "1fa150d9-4de3-4b9f-8fca-6651616614be")
-		)
-		(pin "4"
-			(uuid "d7fda904-08f2-46d0-8e07-896b262d7e46")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "SENS1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "anavi-light-rescue:GND")
-		(at 204.47 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005704b80c")
-		(property "Reference" "#PWR08"
-			(at 204.47 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.47 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 204.47 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "256be11b-c4ef-4bf9-938a-cee2fdf981c8")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "anavi-light-rescue:+3.3V")
-		(at 200.66 17.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005704ba43")
-		(property "Reference" "#PWR09"
-			(at 200.66 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 200.66 14.224 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "687272a7-823c-45f1-9323-63f4d0c9f2e0")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "anavi-light-rescue:R")
-		(at 157.48 22.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-0000570c0762")
-		(property "Reference" "R4"
-			(at 156.21 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7K"
-			(at 157.48 22.86 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistors_SMD:R_0603_HandSoldering"
-			(at 155.702 22.86 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 157.48 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0b581ec6-19ce-4132-a34f-b057d6ca88bd")
-		)
-		(pin "2"
-			(uuid "33a82f10-4417-4c64-86a9-b3ba692dd44c")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "anavi-light-rescue:R")
-		(at 161.29 22.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-0000570c0bd5")
-		(property "Reference" "R5"
-			(at 163.83 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7K"
-			(at 161.29 22.86 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistors_SMD:R_0603_HandSoldering"
-			(at 159.512 22.86 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 161.29 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a94f0f93-cbe4-4bc1-9579-6d37f43dc384")
-		)
-		(pin "2"
-			(uuid "734d7fc0-16f5-46ac-9a62-d1aec48247ec")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "anavi-light-rescue:JUMPER")
+		(lib_id "Jumper:Jumper_2_Open")
 		(at 67.31 110.49 270)
 		(unit 1)
 		(body_style 1)
@@ -7230,6 +6602,7 @@
 		)
 		(property "Datasheet" ""
 			(at 67.31 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7238,8 +6611,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Jumper, 2-pole, open"
 			(at 67.31 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7264,248 +6638,8 @@
 		)
 	)
 	(symbol
-		(lib_id "mylibrary:I2C_SENS_1")
-		(at 182.88 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005752a123")
-		(property "Reference" "SENS2"
-			(at 185.42 25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "I2C_SENS_1"
-			(at 189.23 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 182.88 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 182.88 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7b4da999-f9e4-4c1d-bc75-0b3a3ebad32a")
-		)
-		(pin "2"
-			(uuid "b589a08d-5a8e-4bb2-90d4-ef5270d09c90")
-		)
-		(pin "3"
-			(uuid "a23e3eb7-dcb3-4b09-a1b0-ba2cb214f0a5")
-		)
-		(pin "4"
-			(uuid "b3a5f2e6-3207-4af3-89e3-6d0fa469246e")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "SENS2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mylibrary:I2C_SENS_1")
-		(at 182.88 17.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005752a2f7")
-		(property "Reference" "SENS3"
-			(at 185.42 15.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "I2C_SENS_1"
-			(at 189.23 17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 182.88 17.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 182.88 17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9f2913ee-f300-41d4-9b7a-339ae5970c4d")
-		)
-		(pin "2"
-			(uuid "ed095ff3-b1af-4001-bf59-d68ad7ef3289")
-		)
-		(pin "3"
-			(uuid "5c458ff7-d3f7-4417-a611-6f2981d0e9cc")
-		)
-		(pin "4"
-			(uuid "d0bf1a00-cfe8-4773-a4cd-b6dcc139ab1d")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "SENS3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "anavi-light-rescue:+3.3V")
-		(at 153.67 19.05 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005752af07")
-		(property "Reference" "#PWR012"
-			(at 157.48 19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 150.114 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 153.67 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 153.67 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f6e654e6-0b62-44cf-aa6c-98db940c48e7")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Audio:PCM5102A")
-		(at 208.28 107.95 0)
+		(at 173.99 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7516,7 +6650,7 @@
 		(fields_autoplaced yes)
 		(uuid "00bce5f0-377d-4c62-b794-8cd674cab282")
 		(property "Reference" "U2"
-			(at 212.9633 90.17 0)
+			(at 178.6733 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7527,7 +6661,7 @@
 			)
 		)
 		(property "Value" "PCM5102A"
-			(at 212.9633 92.71 0)
+			(at 178.6733 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7538,7 +6672,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 233.68 124.46 0)
+			(at 199.39 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7549,7 +6683,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/pcm5102a.pdf"
-			(at 208.28 107.95 0)
+			(at 173.99 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7560,7 +6694,7 @@
 			)
 		)
 		(property "Description" "2.1 VRMS, 112dB Audio Stereo DAC with PLL and 32-bit, 384kHz PCM Interface, TSSOP-20"
-			(at 208.28 107.95 0)
+			(at 173.99 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7640,8 +6774,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 167.64 62.23 180)
+		(lib_id "Device:FerriteBead")
+		(at 69.85 29.21 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7650,10 +6784,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "087c3fc9-2683-4576-991e-c6548125910d")
-		(property "Reference" "#PWR0104"
-			(at 167.64 55.88 0)
-			(hide yes)
+		(uuid "0122d306-a75a-4ef2-8828-c2923660d8c2")
+		(property "Reference" "FB1"
+			(at 69.7992 21.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7662,8 +6795,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 167.64 57.15 0)
+		(property "Value" "FerriteBead"
+			(at 69.7992 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7672,8 +6805,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 167.64 62.23 0)
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+			(at 69.85 30.988 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7684,7 +6817,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 62.23 0)
+			(at 69.85 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7694,8 +6827,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 167.64 62.23 0)
+		(property "Description" "Ferrite bead"
+			(at 69.85 29.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7705,12 +6839,1289 @@
 			)
 		)
 		(pin "1"
-			(uuid "1469e4f9-21f8-4b0f-bfbb-170a5b06553c")
+			(uuid "5f21a1b8-c262-4079-9f35-ddc8a4da72e1")
+		)
+		(pin "2"
+			(uuid "983e58ae-a218-40f0-a9c3-d46fc9626e65")
 		)
 		(instances
 			(project "anavi-dac-uhat"
 				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "#PWR0104")
+					(reference "FB1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 48.26 77.47 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0668e3af-1707-44d5-89cd-6b9c1fe63fb4")
+		(property "Reference" "#PWR01"
+			(at 41.91 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 44.45 77.4699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 48.26 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34afc7aa-dd65-4867-9bd9-d5a1333be9b8")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 234.95 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "12d32716-3c2e-41e0-a78c-a43a301d9443")
+		(property "Reference" "#PWR022"
+			(at 234.95 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 234.95 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 234.95 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b98e8375-bdb0-43f5-add4-d4827ec1caad")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 262.89 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1312460b-640f-4bfb-a9c2-75c3d47462e3")
+		(property "Reference" "C14"
+			(at 266.7 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 266.7 130.8099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 263.8552 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 262.89 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "14203c26-707d-42cd-90ca-9caa2be950d6")
+		)
+		(pin "1"
+			(uuid "607fcea4-dbc3-4158-8b0e-cc40077bfe99")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 205.74 139.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "19c8998c-9ae4-45c7-aa62-82146b354131")
+		(property "Reference" "C12"
+			(at 205.74 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 205.74 134.62 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 209.55 138.7348 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 205.74 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fcd1ac5f-28bd-4b64-a7a0-4c6342e07e10")
+		)
+		(pin "2"
+			(uuid "5da2180c-8aae-4f91-a8ec-764933d4b48b")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 189.23 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "264bdacd-3ab3-4039-a7ee-e8a3ef99795c")
+		(property "Reference" "C4"
+			(at 193.04 151.1299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 193.04 153.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 190.1952 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 189.23 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3fd5add5-6451-48fd-ab1c-663d2bd84d88")
+		)
+		(pin "1"
+			(uuid "391df5b7-f43c-4f0d-b642-9a182eb52af8")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 193.04 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2fc76d71-1f9f-47b5-81db-eefc6bff30b5")
+		(property "Reference" "C5"
+			(at 193.04 136.398 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 197.104 130.81 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 196.85 131.1148 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 193.04 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff71fdea-07ba-4ffc-9d60-dc92039ff935")
+		)
+		(pin "2"
+			(uuid "1a55dfd8-5dd8-415a-b082-d95de129fddf")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 195.58 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "36d16d1a-abae-4d5f-8b31-e0746c5d85fb")
+		(property "Reference" "C11"
+			(at 199.39 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 199.39 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 196.5452 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 195.58 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4dcd2a7-1136-4933-933e-26fe8215b973")
+		)
+		(pin "2"
+			(uuid "d4182852-6c1e-4b16-80b2-9a6e1d027057")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 185.42 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "375a7968-0736-42c5-a7ab-4cf7627bb2ea")
+		(property "Reference" "#PWR024"
+			(at 191.77 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 189.23 68.5799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 185.42 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db31757e-add0-432f-a99a-e4bc45fed363")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 125.73 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "37e7e790-c61e-4b37-afe9-6c436cabba9a")
+		(property "Reference" "R8"
+			(at 128.27 156.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 128.27 158.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 123.952 157.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 125.73 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5186fe35-3689-4bcb-8502-30fa1e739e38")
+		)
+		(pin "2"
+			(uuid "b0d924ec-d50a-4729-ae9b-d97389637f30")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 156.21 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4667e291-8a0d-4c5c-bb59-5a125406e9db")
+		(property "Reference" "#PWR034"
+			(at 156.21 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 156.21 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 156.21 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ce5f037-8d3b-430c-95a5-8712f9a2ffee")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 45.72 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "49772ed3-ce19-484e-98bd-64a94ebc872e")
+		(property "Reference" "C3"
+			(at 49.53 30.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 49.53 33.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 46.6852 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 45.72 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "153f6195-6e97-4d43-ae41-abdf736a0bed")
+		)
+		(pin "2"
+			(uuid "9182b449-72fd-4519-9220-7d7332d15c38")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 189.23 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "512f76b3-080d-4640-8d5a-a037574438e9")
+		(property "Reference" "#PWR020"
+			(at 189.23 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 189.23 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 189.23 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7466430a-5aba-4314-8545-e64a9d5f3ac5")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 33.02 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53c67423-bd98-4a4b-9a8a-1de1a0a3046e")
+		(property "Reference" "#PWR011"
+			(at 33.02 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 33.02 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 33.02 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0319497-c99c-473b-a040-128fa55d7aa4")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 167.64 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5616a767-6e2e-4096-9d83-98578f742965")
+		(property "Reference" "#PWR023"
+			(at 171.45 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 163.83 68.5799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 167.64 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 167.64 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3174eb41-3649-4399-8a8a-5151712ccee2")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 125.73 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5bcfe1e6-182e-4cb3-8b1c-5955e9bb76e8")
+		(property "Reference" "#PWR031"
+			(at 125.73 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 125.73 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 125.73 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53135618-9ae8-4ed1-bd6b-8588d777bb33")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 224.79 137.16 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "62cc345d-af7a-424a-b9d6-b3b87b9f6171")
+		(property "Reference" "R6"
+			(at 224.79 130.81 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 224.79 133.35 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 224.79 138.938 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 224.79 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "989df3f8-b0f0-4a94-b66a-7ad8a005a7a8")
+		)
+		(pin "2"
+			(uuid "e9fb8313-5fb7-4f6e-abeb-1ce6cc0ea990")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -7726,9 +8137,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "238664ba-fd01-4bb3-bbd9-bc57a4e5176d")
-		(property "Reference" "#PWR0109"
+		(uuid "6771b71a-cb23-452b-8968-e24f163059a2")
+		(property "Reference" "#PWR05"
 			(at 85.09 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -7771,8 +8181,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 85.09 64.77 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7782,250 +8193,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0928afdc-6787-4d11-9702-ca3f583eeb13")
+			(uuid "9e6ef87d-7abb-41ce-b6f7-c5a30bd550fb")
 		)
 		(instances
 			(project "anavi-dac-uhat"
 				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "#PWR0109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "anavi-miracle-rescue:CONN_01X04")
-		(at 171.45 68.58 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "33b88369-8a2e-4f92-af7a-a49bd22770ec")
-		(property "Reference" "SENS4"
-			(at 171.45 72.39 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CONN_01X04"
-			(at 171.45 74.93 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 171.45 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 171.45 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "746029da-e8b7-4414-af00-4eb39b5cacdf")
-		)
-		(pin "2"
-			(uuid "8609aa56-3226-4298-9295-292ed15ed7e7")
-		)
-		(pin "3"
-			(uuid "fc5535d0-d6ce-4dd3-b5fb-fbc8dd1b4cf5")
-		)
-		(pin "4"
-			(uuid "c773a038-976b-4a83-8a93-6d19a4c1bd99")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "SENS4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 200.66 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3d5312e6-e520-40e1-853a-394e7cea0d68")
-		(property "Reference" "#PWR0108"
-			(at 200.66 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 200.66 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3ed45e99-c499-4ad4-88d4-825e759c2f3e")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "#PWR0108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 200.66 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "42d3db6b-5114-4cf5-8240-875aa75dee93")
-		(property "Reference" "#PWR0107"
-			(at 200.66 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 200.66 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "27fb6f34-b0fb-48b9-8c12-d1311b90f1b6")
-		)
-		(instances
-			(project "anavi-dac-uhat"
-				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "#PWR0107")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -8033,7 +8206,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 252.73 40.64 0)
+		(at 177.8 80.01 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8042,31 +8215,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "49772ed3-ce19-484e-98bd-64a94ebc872e")
-		(property "Reference" "C3"
-			(at 256.54 39.3699 0)
+		(uuid "6b37ec60-dc0a-4cc9-a65d-6e7ac33030ac")
+		(property "Reference" "C9"
+			(at 177.8 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "10uF"
-			(at 256.54 41.9099 0)
+			(at 177.8 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 253.6952 44.45 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 181.61 79.0448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8077,7 +8248,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 40.64 0)
+			(at 177.8 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8088,7 +8259,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 252.73 40.64 0)
+			(at 177.8 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8099,24 +8270,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "153f6195-6e97-4d43-ae41-abdf736a0bed")
+			(uuid "724250c4-4cfe-4adb-82d2-c2ec42b53534")
 		)
 		(pin "2"
-			(uuid "9182b449-72fd-4519-9220-7d7332d15c38")
+			(uuid "74c7edb6-fa39-4dd9-be15-b692c85224a0")
 		)
 		(instances
 			(project "anavi-dac-uhat"
 				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "C3")
+					(reference "C9")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "GND_1")
-		(lib_id "power:GND")
-		(at 240.03 45.72 0)
+		(lib_id "power:+3.3V")
+		(at 220.98 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8124,10 +8294,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "53c67423-bd98-4a4b-9a8a-1de1a0a3046e")
-		(property "Reference" "#PWR011"
-			(at 240.03 52.07 0)
+		(uuid "6b6e86cf-fdf8-419e-8e29-2374f7221260")
+		(property "Reference" "#PWR029"
+			(at 220.98 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8137,8 +8306,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 240.03 50.8 0)
+		(property "Value" "+3.3V"
+			(at 220.98 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8148,7 +8317,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 240.03 45.72 0)
+			(at 220.98 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8159,7 +8328,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 45.72 0)
+			(at 220.98 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8169,8 +8338,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 240.03 45.72 0)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 220.98 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8181,12 +8350,90 @@
 			)
 		)
 		(pin "1"
-			(uuid "d0319497-c99c-473b-a040-128fa55d7aa4")
+			(uuid "752dec79-588b-4be3-bf64-e086643c20b3")
 		)
 		(instances
 			(project "anavi-dac-uhat"
 				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "#PWR011")
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 176.53 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6caad9bb-d868-47f6-8567-f98bd040ab1e")
+		(property "Reference" "#PWR026"
+			(at 176.53 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 176.53 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 176.53 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17980c51-2439-47cb-a59f-adce17dd4877")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -8194,7 +8441,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 252.73 46.99 0)
+		(at 45.72 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8205,7 +8452,7 @@
 		(fields_autoplaced yes)
 		(uuid "7287a3bd-8bfd-46c6-adab-1361fac860b1")
 		(property "Reference" "#PWR014"
-			(at 252.73 53.34 0)
+			(at 45.72 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8216,7 +8463,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 252.73 52.07 0)
+			(at 45.72 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8226,7 +8473,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 252.73 46.99 0)
+			(at 45.72 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8237,7 +8484,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 46.99 0)
+			(at 45.72 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8248,7 +8495,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 252.73 46.99 0)
+			(at 45.72 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8271,8 +8518,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
-		(at 226.06 46.99 0)
+		(lib_id "power:+3.3VA")
+		(at 80.01 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8281,9 +8528,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "777c485f-1974-4841-b286-ae12ad434285")
-		(property "Reference" "#PWR013"
-			(at 226.06 53.34 0)
+		(uuid "75b2993a-2139-4b07-bd71-e5e235b28832")
+		(property "Reference" "#PWR017"
+			(at 80.01 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8293,8 +8540,8 @@
 				)
 			)
 		)
-		(property "Value" "GNDA"
-			(at 226.06 52.07 0)
+		(property "Value" "+3.3VA"
+			(at 80.01 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8304,7 +8551,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 46.99 0)
+			(at 80.01 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8315,7 +8562,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 46.99 0)
+			(at 80.01 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 80.01 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c1b8e30-5b59-40a7-bfa4-25622ebdbf65")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 19.05 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "777c485f-1974-4841-b286-ae12ad434285")
+		(property "Reference" "#PWR013"
+			(at 19.05 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 19.05 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 19.05 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8326,7 +8651,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 226.06 46.99 0)
+			(at 19.05 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8349,9 +8674,8 @@
 		)
 	)
 	(symbol
-		(lib_name "+3.3V_1")
-		(lib_id "power:+3.3V")
-		(at 252.73 29.21 0)
+		(lib_id "Device:C")
+		(at 275.59 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8360,30 +8684,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7f6a2235-a15a-475b-b5d2-bc84378d6e2b")
-		(property "Reference" "#PWR015"
-			(at 252.73 33.02 0)
-			(hide yes)
+		(uuid "77c01d51-0d3e-4504-b0f0-a15e38ad0764")
+		(property "Reference" "C15"
+			(at 279.4 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 252.73 24.13 0)
+		(property "Value" "10uF"
+			(at 279.4 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 252.73 29.21 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 276.5552 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8394,7 +8719,323 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 29.21 0)
+			(at 275.59 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 275.59 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "445e219d-7cf0-4bc3-845c-2fd947ac7d34")
+		)
+		(pin "2"
+			(uuid "1b18e6b6-5744-4b03-a5de-ad8625ab6ac7")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 176.53 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7cb6f155-c7ab-4b81-a81e-2ed27c06babb")
+		(property "Reference" "#PWR018"
+			(at 176.53 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 176.53 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 176.53 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bafd6a80-a48d-41a8-a262-175138cf52b9")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 234.95 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7cfc23dd-35bd-4fa8-8e67-55687687b854")
+		(property "Reference" "C7"
+			(at 238.76 140.9699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2nF"
+			(at 238.76 143.5099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 235.9152 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 234.95 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e81545ca-64b0-4961-8c0b-204060f12c86")
+		)
+		(pin "2"
+			(uuid "deb4bf3e-b591-4810-83ec-bf873b11de22")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 85.09 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d6e72f7-ebc2-48ee-8039-f8bf2de30b69")
+		(property "Reference" "#PWR038"
+			(at 85.09 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 85.09 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78549968-3c4a-4c74-9f73-1fabddc191e4")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 45.72 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f6a2235-a15a-475b-b5d2-bc84378d6e2b")
+		(property "Reference" "#PWR015"
+			(at 45.72 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 45.72 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8405,7 +9046,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 252.73 29.21 0)
+			(at 45.72 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8428,8 +9069,246 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 140.97 167.64 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "886491b2-c605-410d-b1f1-05b1ebbb3dea")
+		(property "Reference" "#PWR030"
+			(at 140.97 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 140.97 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 140.97 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 140.97 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4bc7004e-4a05-4b4b-abed-efe84da364e0")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 236.22 44.45 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d0d9477-01b6-4b7e-ac6f-7e03d1ddf431")
+		(property "Reference" "#PWR037"
+			(at 242.57 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 240.03 44.4499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 236.22 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0db29b5-4b53-4105-804b-7d459c6bbac7")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 133.35 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9bbb39f6-0da3-47a1-bd92-93abef1c056e")
+		(property "Reference" "R9"
+			(at 135.89 156.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 135.89 158.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 131.572 157.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 133.35 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1121a608-54b7-440f-bbc2-c72c53e81cdb")
+		)
+		(pin "2"
+			(uuid "7b92593f-8884-40ca-a4ca-39b51c0c08e3")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SJ-3523-SMT-TR:SJ-3523-SMT-TR")
-		(at 251.46 73.66 0)
+		(at 220.98 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8440,7 +9319,7 @@
 		(fields_autoplaced yes)
 		(uuid "9f51d4db-1e00-4ed2-a244-f513b5acaadd")
 		(property "Reference" "J1"
-			(at 250.7952 63.5 0)
+			(at 220.3152 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8450,7 +9329,7 @@
 			)
 		)
 		(property "Value" "SJ-3523-SMT-TR"
-			(at 250.7952 66.04 0)
+			(at 220.3152 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8460,7 +9339,7 @@
 			)
 		)
 		(property "Footprint" "SJ-3523-SMT-TR:SAME_SKY_SJ-3523-SMT-TR"
-			(at 251.46 73.66 0)
+			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8472,7 +9351,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/SJ-3523-SMT-TR_Same_Sky.pdf"
-			(at 251.46 73.66 0)
+			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8484,7 +9363,7 @@
 			)
 		)
 		(property "Description" "3.5 mm, Stereo, Right Angle, Surface Mount (SMT), 3 Conductors, 0 Internal Switches, Audio Jack Connector"
-			(at 251.46 73.66 0)
+			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8496,7 +9375,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/SJ-3523-SMT-TR_Same_Sky.pdf"
-			(at 251.46 73.66 0)
+			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8508,7 +9387,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Same Sky"
-			(at 251.46 73.66 0)
+			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8520,7 +9399,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "5.5mm"
-			(at 251.46 73.66 0)
+			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8532,7 +9411,7 @@
 			)
 		)
 		(property "MPN" "SJ-3523-SMT-TR"
-			(at 251.46 73.66 0)
+			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8544,7 +9423,7 @@
 			)
 		)
 		(property "NOTES" "Land pattern per Same Sky recommended PCB layout (datasheet rev 1.07). Pad 4 of the series layout is not used: pin 4 is NP on SJ-3523-SMT (no terminal 4 on the part), so the footprint has pads 1 to 3 only. Two 1.70 mm non-plated holes for the locating pegs."
-			(at 251.46 73.66 0)
+			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8556,7 +9435,7 @@
 			)
 		)
 		(property "PARTREV" "1.07"
-			(at 251.46 73.66 0)
+			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8568,7 +9447,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/SJ-3523-SMT-TR/Same+Sky/view-part/"
-			(at 251.46 73.66 0)
+			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8580,7 +9459,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 251.46 73.66 0)
+			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8592,7 +9471,7 @@
 			)
 		)
 		(property "UNIT" "MM"
-			(at 251.46 73.66 0)
+			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8622,8 +9501,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 226.06 29.21 0)
+		(lib_id "power:GNDA")
+		(at 189.23 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8632,9 +9511,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c401cdfa-1c8a-4a83-83be-d4e56dba787a")
-		(property "Reference" "#PWR010"
-			(at 226.06 33.02 0)
+		(uuid "a11eece2-014f-4171-ae3e-b3be1df48b5f")
+		(property "Reference" "#PWR027"
+			(at 189.23 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8644,8 +9523,8 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
-			(at 226.06 24.13 0)
+		(property "Value" "GNDA"
+			(at 189.23 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8655,7 +9534,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 29.21 0)
+			(at 189.23 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8666,7 +9545,1026 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 29.21 0)
+			(at 189.23 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 189.23 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0bf26a7d-3cfd-449b-a903-022e3a99a6b5")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 156.21 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a147e730-416b-4966-80f0-1b17cca80526")
+		(property "Reference" "R12"
+			(at 158.75 156.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 158.75 158.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 154.432 157.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 156.21 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d647412b-5d8e-48c4-a24b-5dea729ddeb8")
+		)
+		(pin "2"
+			(uuid "0506ad4d-91f4-42a7-8a31-e894b842c4aa")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 185.42 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3216eb4-9aa4-414e-95f3-0f920587221e")
+		(property "Reference" "#PWR025"
+			(at 191.77 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 189.23 80.0099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 185.42 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3d15eff-40f2-4309-ab81-e839e79b12c3")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 213.36 147.32 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a953867c-63e2-47af-a56e-31a094346834")
+		(property "Reference" "C13"
+			(at 213.36 139.7 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 213.36 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 217.17 146.3548 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 213.36 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9fd9af96-7220-4ac1-8700-5e07dceedc31")
+		)
+		(pin "1"
+			(uuid "c444139a-3091-4c21-8f84-6f78930ec1de")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 20.32 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ab4cd102-4128-4bf2-a4de-2c8aa06b8592")
+		(property "Reference" "#PWR02"
+			(at 20.32 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 20.32 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 20.32 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fcce4831-2cfa-4d0e-b453-99a7408c3aac")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 182.88 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad99892d-f186-4d89-8f09-2c798364ac26")
+		(property "Reference" "C10"
+			(at 186.69 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 186.69 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 183.8452 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 182.88 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0b2db038-f884-4a71-83f0-ec50b735aaaf")
+		)
+		(pin "1"
+			(uuid "c10e4c29-e9a6-4365-825b-a714c903cd48")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 148.59 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b13f0213-da6e-49b8-a13c-8c5a5c51519d")
+		(property "Reference" "#PWR033"
+			(at 148.59 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 148.59 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 148.59 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f2a26f4-8632-47c1-b2ec-9761eff5d26e")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 236.22 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b598fdd7-5926-449e-abc8-65ed7984a328")
+		(property "Reference" "#PWR035"
+			(at 242.57 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 240.03 63.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 236.22 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5002a6d5-651c-48af-b5a5-fa117575a55f")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PJRAN2X1U01AUX:PJRAN2X1U01AUX")
+		(at 222.25 41.91 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b865cd3a-d873-4797-bd8d-5c9be948af32")
+		(property "Reference" "J2"
+			(at 221.2113 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PJRAN2X1U01AUX"
+			(at 221.2113 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PJRAN2X1U01AUX:SWITCHCRAFT_PJRAN2X1U01AUX"
+			(at 222.25 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PJRAN2X1U01AUX_Switchcraft_Inc..pdf"
+			(at 222.25 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "2 POS RA PH JK R-W G | Switchcraft PJRAN2X1U01AUX"
+			(at 222.25 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PJRAN2X1U01AUX_Switchcraft_Inc..pdf"
+			(at 222.25 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Switchcraft Inc."
+			(at 222.25 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "PJRAN2X1U01AUX"
+			(at 222.25 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PJRAN2X1U01AUX/SWITCHCRAFT/view-part/"
+			(at 222.25 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3_A"
+			(uuid "45139c6f-f745-4c7b-9975-13846f154353")
+		)
+		(pin "2_B"
+			(uuid "2f0c540b-91f3-4c75-8e01-5731673fe377")
+		)
+		(pin "1_B"
+			(uuid "b37ef3a3-6a07-40e2-8ada-f9a1e06864de")
+		)
+		(pin "3_B"
+			(uuid "813719a6-e7e8-41af-826b-17f991486be0")
+		)
+		(pin "2_A"
+			(uuid "1e5dd877-33d6-4f0a-8f30-6416a0e9e51c")
+		)
+		(pin "1_A"
+			(uuid "3b1511df-3ef8-4e44-9db9-ea3dd3e8250c")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "J2")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 148.59 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf98521f-fb6f-4a1e-9516-044f6e81a891")
+		(property "Reference" "R11"
+			(at 151.13 156.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 151.13 158.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 146.812 157.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 148.59 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1e2840d-ee71-4ec4-9f1b-17a8ee0a2651")
+		)
+		(pin "2"
+			(uuid "6e411a3a-43c4-4ca3-a8b0-d3e03d36c1a7")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 59.69 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c272d73f-2a04-4d4b-b584-062437c87c59")
+		(property "Reference" "#PWR016"
+			(at 59.69 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 59.69 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 59.69 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "463902c8-fcc4-4f6c-8aea-441eb98bda28")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 234.95 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2ff77ba-c97b-443f-9808-91e352518ddd")
+		(property "Reference" "C6"
+			(at 238.76 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2nF"
+			(at 238.76 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 235.9152 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 234.95 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb2eab30-9bfa-432f-89c5-cc0bf0945476")
+		)
+		(pin "2"
+			(uuid "46e39d6b-283a-4e3e-b90e-f3b7de7d48d1")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 19.05 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c401cdfa-1c8a-4a83-83be-d4e56dba787a")
+		(property "Reference" "#PWR010"
+			(at 19.05 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 19.05 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 19.05 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8677,7 +10575,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 226.06 29.21 0)
+			(at 19.05 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8700,8 +10598,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 170.18 59.69 0)
+		(lib_id "Device:R")
+		(at 140.97 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8710,30 +10608,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cf555529-ac23-4c25-a9ee-71c5c56e6a09")
-		(property "Reference" "#PWR0103"
-			(at 170.18 63.5 0)
-			(hide yes)
+		(uuid "c4ebc457-2c8c-4180-aee6-a1442245bca1")
+		(property "Reference" "R10"
+			(at 143.51 156.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 170.18 54.61 0)
+		(property "Value" "10k"
+			(at 143.51 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 170.18 59.69 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 139.192 157.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8744,7 +10643,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 59.69 0)
+			(at 140.97 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8754,8 +10653,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 170.18 59.69 0)
+		(property "Description" "Resistor"
+			(at 140.97 157.48 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8765,12 +10665,172 @@
 			)
 		)
 		(pin "1"
-			(uuid "553dc400-5635-45f0-b780-21039bda54c6")
+			(uuid "9c6f799e-e606-4b78-9574-09ca3d3a8787")
+		)
+		(pin "2"
+			(uuid "bd79905a-9edb-4292-854e-3691a39f1679")
 		)
 		(instances
 			(project "anavi-dac-uhat"
 				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
-					(reference "#PWR0103")
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 224.79 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5ecb11d-be96-4210-ab3e-d20d84b3107b")
+		(property "Reference" "#PWR028"
+			(at 224.79 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 224.79 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 224.79 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca3a946f-c029-4e02-8318-2b53171f2034")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 236.22 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc2d7ab4-ac9f-4f9c-8aa5-135d9bf1dc76")
+		(property "Reference" "#PWR036"
+			(at 242.57 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 240.03 30.4799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 236.22 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5b2695c-85e3-429b-9263-fe90563d1a2c")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -8778,7 +10838,7 @@
 	)
 	(symbol
 		(lib_id "PJRAN2X1U01AUX:PJRAN2X1U01AUX")
-		(at 176.53 133.35 0)
+		(at 222.25 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8789,7 +10849,7 @@
 		(fields_autoplaced yes)
 		(uuid "d0b5dfe2-b172-42fc-a04a-54a93be221d8")
 		(property "Reference" "J2"
-			(at 175.4913 125.73 0)
+			(at 221.2113 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8799,7 +10859,7 @@
 			)
 		)
 		(property "Value" "PJRAN2X1U01AUX"
-			(at 175.4913 128.27 0)
+			(at 221.2113 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8809,7 +10869,7 @@
 			)
 		)
 		(property "Footprint" "PJRAN2X1U01AUX:SWITCHCRAFT_PJRAN2X1U01AUX"
-			(at 176.53 133.35 0)
+			(at 222.25 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8821,7 +10881,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PJRAN2X1U01AUX_Switchcraft_Inc..pdf"
-			(at 176.53 133.35 0)
+			(at 222.25 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8833,7 +10893,7 @@
 			)
 		)
 		(property "Description" "2 POS RA PH JK R-W G | Switchcraft PJRAN2X1U01AUX"
-			(at 176.53 133.35 0)
+			(at 222.25 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8845,7 +10905,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PJRAN2X1U01AUX_Switchcraft_Inc..pdf"
-			(at 176.53 133.35 0)
+			(at 222.25 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8857,7 +10917,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Switchcraft Inc."
-			(at 176.53 133.35 0)
+			(at 222.25 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8869,7 +10929,7 @@
 			)
 		)
 		(property "MPN" "PJRAN2X1U01AUX"
-			(at 176.53 133.35 0)
+			(at 222.25 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8881,7 +10941,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/PJRAN2X1U01AUX/SWITCHCRAFT/view-part/"
-			(at 176.53 133.35 0)
+			(at 222.25 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8896,13 +10956,13 @@
 			(uuid "bcbefc7c-b7af-4c0c-8f66-dcbc2f0d4558")
 		)
 		(pin "2_B"
-			(uuid "2f0c540b-91f3-4c75-8e01-5731673fe377")
+			(uuid "2f0c540b-91f3-4c75-8e01-5731673fe378")
 		)
 		(pin "1_B"
-			(uuid "b37ef3a3-6a07-40e2-8ada-f9a1e06864de")
+			(uuid "b37ef3a3-6a07-40e2-8ada-f9a1e06864df")
 		)
 		(pin "3_B"
-			(uuid "813719a6-e7e8-41af-826b-17f991486be0")
+			(uuid "813719a6-e7e8-41af-826b-17f991486be1")
 		)
 		(pin "2_A"
 			(uuid "df50d5fb-b298-4baf-be7b-e9bc2d37f572")
@@ -8920,8 +10980,322 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDA")
+		(at 133.35 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d19318ff-8fff-48dd-bf9b-cc9729b99f95")
+		(property "Reference" "#PWR032"
+			(at 133.35 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 133.35 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 133.35 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d2a31388-0d91-4860-88d0-465b9eaab7a0")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 171.45 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d8c8a267-6fec-4f85-94a5-7c3bf9aee6d8")
+		(property "Reference" "#PWR019"
+			(at 171.45 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 171.45 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 171.45 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb02b76f-102c-4b3e-aae9-08d3a43027b0")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 234.95 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e5a9c667-08f6-4341-9ff5-9c04f53b7629")
+		(property "Reference" "#PWR021"
+			(at 234.95 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 234.95 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 234.95 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce159536-04d9-498d-98f0-403f8ec9d7a5")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 224.79 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e612757b-33f3-46e7-8462-ffd51350ba26")
+		(property "Reference" "R7"
+			(at 224.79 105.41 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 224.79 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 224.79 113.538 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 224.79 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6d809b34-dc28-445a-b465-d530aa30e7c3")
+		)
+		(pin "1"
+			(uuid "9d99af5d-d3bc-40e0-831c-d290b97416dd")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Regulator_Linear:AP2127K-3.3")
-		(at 240.03 35.56 0)
+		(at 33.02 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8932,7 +11306,7 @@
 		(fields_autoplaced yes)
 		(uuid "ea495811-b70f-4918-9057-74c25dbf673e")
 		(property "Reference" "U3"
-			(at 240.03 26.67 0)
+			(at 33.02 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8942,7 +11316,7 @@
 			)
 		)
 		(property "Value" "AP2127K-3.3"
-			(at 240.03 29.21 0)
+			(at 33.02 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8952,7 +11326,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 240.03 27.305 0)
+			(at 33.02 18.415 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8963,7 +11337,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2127.pdf"
-			(at 240.03 33.02 0)
+			(at 33.02 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8974,7 +11348,7 @@
 			)
 		)
 		(property "Description" "300mA low dropout linear regulator, shutdown pin, 2.5V-6V input voltage, 3.3V fixed positive output, SOT-23-5"
-			(at 240.03 35.56 0)
+			(at 33.02 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9010,7 +11384,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 226.06 40.64 0)
+		(at 19.05 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9021,7 +11395,7 @@
 		(fields_autoplaced yes)
 		(uuid "f73527fa-7409-4692-b000-b725a39e678d")
 		(property "Reference" "C2"
-			(at 229.87 39.3699 0)
+			(at 22.86 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9032,7 +11406,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 229.87 41.9099 0)
+			(at 22.86 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9042,8 +11416,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 227.0252 44.45 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 20.0152 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9054,7 +11428,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 40.64 0)
+			(at 19.05 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9065,7 +11439,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 226.06 40.64 0)
+			(at 19.05 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9085,6 +11459,86 @@
 			(project "anavi-dac-uhat"
 				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 177.8 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fe426aca-99a1-4860-9f83-d014bddc578e")
+		(property "Reference" "C8"
+			(at 177.8 60.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 177.8 63.5 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 181.61 67.6148 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 177.8 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c5963706-41ef-4c61-ab8e-1312371b2f71")
+		)
+		(pin "1"
+			(uuid "b063736a-070a-440c-9d26-ad29686c5fe9")
+		)
+		(instances
+			(project "anavi-dac-uhat"
+				(path "/306ffac2-e971-4e23-bc08-cf0f4dfd52da"
+					(reference "C8")
 					(unit 1)
 				)
 			)
